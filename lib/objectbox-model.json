@@ -1,0 +1,63 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:1336731236984168192",
+      "lastPropertyId": "7:4414340534476581027",
+      "name": "Product",
+      "flags": 2,
+      "properties": [
+        {
+          "id": "1:2220459091819200946",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8190297755935159504",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:7534048606801423099",
+          "name": "sku",
+          "type": 9
+        },
+        {
+          "id": "4:1465890300669195731",
+          "name": "locationShelves",
+          "type": 9
+        },
+        {
+          "id": "5:977214587289562209",
+          "name": "locationLevel",
+          "type": 9
+        },
+        {
+          "id": "6:5300784193986858034",
+          "name": "quantity",
+          "type": 6
+        },
+        {
+          "id": "7:4414340534476581027",
+          "name": "recordTime",
+          "type": 9
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:1336731236984168192",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
